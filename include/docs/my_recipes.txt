@@ -1,0 +1,25 @@
+I can help you with a quick and delicious dinner idea that can be made in 15 minutes or less.
+
+Here are a few options:
+
+Grilled Cheese Sandwich: All you need is some bread, cheese, and a skillet or grill. Place the bread and cheese in the skillet, and cook until the cheese is melted and the bread is toasted.
+Spinach and Cheese Omelette: Whip up an omelette with eggs, spinach, and cheese. Cook in a skillet over medium heat until the eggs are set and the cheese is melted.
+Avocado Toast: Toast some bread, mash an avocado, and spread it on top. Add a sliced egg, a sprinkle of cheese, and a sprinkle of spinach for added flavor and nutrition.
+Which one of these options sounds like something you'd like to make for dinner? I can provide more detailed instructions if you need them!
+
+
+
+
+
+
+
+
+
+Make it vegetarian," or "Give me a shopping list for a second dish.
+
+
+
+
+
+llama3.2:latest
+{"type":"function","name":"create_task","parameters":{"tasks":[{"content":"Make it vegetarian","id":"","status":"","content":"Make it vegetarian","id":"","status":""},{"content":"Give me a shopping list for a second dish","id":"","status":"","content":"Give me a shopping list for a second dish","id":"","status":""}]}}
